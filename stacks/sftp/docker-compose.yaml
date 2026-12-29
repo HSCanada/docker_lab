@@ -1,0 +1,9 @@
+services:
+  sftp:
+    image: atmoz/sftp
+    restart: unless-stopped
+    volumes:
+      - ./data/upload:/home/foo/upload
+    ports:
+      - "2222:22"
+    command: foo:pass:1000
